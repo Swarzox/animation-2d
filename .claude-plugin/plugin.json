@@ -1,0 +1,10 @@
+{
+  "name": "animation-2d",
+  "version": "1.0.0",
+  "description": "Make 2D animated story videos (YouTube Shorts and long-form) entirely in code: fully designed characters with real faces, outfits and gestures on illustrated sets, timed to an ElevenLabs narration and rendered with HyperFrames. No image or video generator, no animation software.",
+  "author": { "name": "Make With Remi", "url": "https://www.youtube.com/@makewithremi" },
+  "homepage": "https://github.com/Swarzox/animation-2d",
+  "repository": "https://github.com/Swarzox/animation-2d",
+  "license": "MIT",
+  "keywords": ["animation", "2d", "shorts", "youtube", "faceless", "history", "explainer", "hyperframes", "elevenlabs"]
+}

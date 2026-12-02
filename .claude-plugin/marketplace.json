@@ -1,0 +1,8 @@
+{
+  "name": "animation-2d",
+  "description": "Free Claude Code plugin by Make With Remi: 2D animated story videos made entirely in code.",
+  "owner": { "name": "Make With Remi", "url": "https://www.youtube.com/@makewithremi" },
+  "plugins": [
+    { "name": "animation-2d", "source": "./", "description": "2D animated story videos (Shorts and long-form) entirely in code: designed characters, sets, gestures, captions." }
+  ]
+}

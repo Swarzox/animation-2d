@@ -1,0 +1,18 @@
+{
+  "format": "short",
+  "voice": "audio/takes/story.wav",
+  "words": "audio/story.words.json",
+  "out": "video",
+  "prop_files": ["props/crates.js"],
+  "scenes": [
+    { "start": 0, "set": "street", "seed": 2, "frame": { "x": 960, "y": 600, "w": 940 }, "move": { "zoom": 1.08 },
+      "labels": [ { "text": "MARCH 3, 1921 · NEW YORK", "style": "chip", "at": 0.3 } ],
+      "cast": [ { "id": "joe", "x": 760, "scale": 1.5, "look": { "outfit": "coat", "hat": "fedora", "moustache": "classic", "skin": "tan" } } ],
+      "props": [ { "use": "crates", "args": { "x": 1280, "fall_at": "@fell" } } ],
+      "do": [ { "who": "joe", "act": "point", "at": "@crates", "dur": 1.3, "side": "R" },
+              { "who": "joe", "act": "expression", "at": "@fell", "name": "surprised" } ] },
+    { "start": "@But", "set": "office", "frame": { "x": 960, "y": 560, "w": 620 }, "move": { "zoom": 1.12 },
+      "cast": [ { "id": "joe", "x": 960, "scale": 1.6, "look": { "outfit": "coat", "hat": "fedora", "moustache": "classic", "skin": "tan" } } ],
+      "do": [ { "who": "joe", "act": "shrug", "at": "@nobody", "dur": 1.5 }, { "who": "joe", "act": "expression", "at": "@nobody", "name": "skeptical" } ] }
+  ]
+}
